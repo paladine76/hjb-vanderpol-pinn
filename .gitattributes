@@ -11,3 +11,5 @@
 *.pkl binary
 *.npz binary
 *.npy binary
+
+*.ipynb linguist-detectable=false
