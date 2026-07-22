@@ -1,0 +1,13 @@
+# Normalize line endings for text files
+* text=auto eol=lf
+
+# Notebooks: diff/merge as text, but let nbdime/nbstripout handle real diffing if configured
+*.ipynb text eol=lf
+
+# Treat images and binary assets as binary (no line-ending conversion, no text diff)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pkl binary
+*.npz binary
+*.npy binary

@@ -1,0 +1,14 @@
+# Core JAX ecosystem -- no TensorFlow/Keras or PyTorch used anywhere in this project
+jax>=0.4.20
+jaxlib>=0.4.20
+optax>=0.1.7
+
+# Numerics: Riccati solve (differential Riccati + trace term), the classical
+# grid HJB solver, and rollout/grid interpolation for validation
+numpy>=1.24
+scipy>=1.11
+
+# Notebook + plotting (demo only; not required to use the hjb_pinn package)
+matplotlib>=3.7
+jupyter>=1.0
+ipykernel>=6.25
