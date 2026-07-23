@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "HJB-VanderPol-PINN: A Physics-Informed Neural Network Solver for Stochastic Optimal Control"
+abstract: >-
+  A physics-informed neural network (PINN) that solves the Hamilton-Jacobi-Bellman
+  (HJB) equation for stochastic optimal control of a noise-driven, open-loop-unstable
+  Van der Pol oscillator. The value function is learned directly from the PDE, with
+  the optimal feedback law derived from its gradient and no demonstration data or
+  reference controller used in training. Addresses the non-uniqueness of HJB
+  solutions via domain scoping, an analytically-derived equilibrium anchor, Hessian
+  cross-term supervision, and anchoring along the HJB characteristics. The resulting
+  controller outperforms a classical LQR baseline by 37% in realized cost and tracks
+  a classical grid-based solver to within ~5%.
+authors:
+  - family-names: Hardiansyah
+    given-names: Irzam
+    affiliation: "Karolinska Institutet"
+repository-code: "https://github.com/paladine76/hjb-vanderpol-pinn"
+url: "https://github.com/paladine76/hjb-vanderpol-pinn"
+keywords:
+  - physics-informed neural networks
+  - Hamilton-Jacobi-Bellman equation
+  - stochastic optimal control
+  - Van der Pol oscillator
+  - JAX
+  - scientific machine learning
+license: MIT  
+version: 1.0.0  
+date-released: "2026-07-23"  
